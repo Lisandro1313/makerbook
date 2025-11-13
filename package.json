@@ -1,0 +1,29 @@
+{
+  "name": "makerbook-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MakerBook - Editor de historias interactivas con Realidad Aumentada",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:editor": "npm run dev --workspace=packages/editor-web",
+    "dev:backend": "npm run dev --workspace=packages/backend",
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "clean": "npm run clean --workspaces --if-present"
+  },
+  "keywords": [
+    "augmented-reality",
+    "storytelling",
+    "interactive-books",
+    "ar",
+    "3d"
+  ],
+  "author": "MakerBook Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
